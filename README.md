@@ -3,7 +3,8 @@
 What I'm working on
 
 - VCFG - framegen for ps4
--- shadps4 fork 
+
+-- shadps4 fork for working on ps4 plugins
 - model for russian hand-written text (not released yet)
 
 - [Email](nivivap@gmail.com)
